@@ -10,6 +10,7 @@
 
 ## Посты
 
+- [Создание интерфейса на `Rust` используя `GPUI`: первый подход](https://4irik.github.io/log/post/gpui-first-attempt.md): 2026-11-29
 - [Трамплин: рекурсия любой глубины в PHP](https://4irik.github.io/log/post/trampoline.md): 2026-11-14
 - [Написание заметок для LinkedIn в Markdown. Вайбкодим свой преобразователь форматов в Cursor. ](https://4irik.github.io/log/post/linkedin-post-formatter.md): 2025-11-19
 - [Замена удалённого в PHPUnit 10 метода `withConsecutive` с помощью ChatGPT](https://4irik.github.io/log/post/phpunit-replace-with_consecutive-with-ai.md): 2025-09-11
